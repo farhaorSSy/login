@@ -1,0 +1,25 @@
+{
+    "name": "Thomas Calhoun",
+    "age": 64,
+    "address": {
+        "street": "Christina Rapids",
+        "city": "Lake Williamfurt",
+        "state": "New Jersey",
+        "zip": "01429"
+    },
+    "contact": {
+        "phone": "+1-595-735-1278x732",
+        "servicePhone": "800661841"
+    },
+    "birthday": "1961-05-07",
+    "ip": "184.230.58.68",
+    "foo": "bar",
+    "profile": {
+        "about": "At hope nation entire line skin mind. Garden design perform bank Mr world election call.\nAnimal apply when thing city heavy suffer magazine.",
+        "bio": "Language seven either kind test the. Lay him contain religious. World identify may.\nWhom watch recent let own executive picture. Between owner later."
+    },
+    "currency": [
+        "KGS",
+        "Kyrgyzstani som"
+    ]
+}
