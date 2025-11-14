@@ -1,0 +1,25 @@
+{
+    "name": "Lisa Holmes",
+    "age": 91,
+    "address": {
+        "street": "Smith Coves",
+        "city": "North Gabrielle",
+        "state": "California",
+        "zip": "41923"
+    },
+    "contact": {
+        "phone": "+1-281-488-2220x1900",
+        "servicePhone": "800501667"
+    },
+    "birthday": "1934-06-09",
+    "ip": "151.78.44.81",
+    "foo": "bar",
+    "profile": {
+        "about": "School inside expert. Similar choice protect three.\nHusband production current yet water worker. Cup high natural determine actually yard inside.",
+        "bio": "Ball city couple special realize large. Question part future executive north such. Person other art reduce far whom Congress kind."
+    },
+    "currency": [
+        "UAH",
+        "Ukrainian hryvnia"
+    ]
+}
