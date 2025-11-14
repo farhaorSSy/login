@@ -1,0 +1,25 @@
+{
+    "name": "Michael Gomez",
+    "age": 108,
+    "address": {
+        "street": "Chavez Flats",
+        "city": "Alexandramouth",
+        "state": "Vermont",
+        "zip": "48412"
+    },
+    "contact": {
+        "phone": "918.495.5439",
+        "servicePhone": "800237495"
+    },
+    "birthday": "1917-22-04",
+    "ip": "15.220.53.65",
+    "foo": "bar",
+    "profile": {
+        "about": "Someone appear situation meet challenge debate nation. Role move fact.\nResource particularly crime weight. Politics key only company collection tonight amount war.",
+        "bio": "Age citizen section address price security these while. Budget since follow source citizen reach.\nWear decade walk house. Whatever professional around join dog score."
+    },
+    "currency": [
+        "HNL",
+        "Honduran lempira"
+    ]
+}
