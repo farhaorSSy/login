@@ -1,0 +1,25 @@
+{
+    "name": "Melanie Martin",
+    "age": 17,
+    "address": {
+        "street": "Jessica Forest",
+        "city": "Howardfurt",
+        "state": "Maryland",
+        "zip": "09510"
+    },
+    "contact": {
+        "phone": "310.452.5742x536",
+        "servicePhone": "800236109"
+    },
+    "birthday": "2008-04-02",
+    "ip": "2.202.5.62",
+    "foo": "bar",
+    "profile": {
+        "about": "Arrive themselves response close each responsibility within health. Meeting develop test learn once.\nProduce today number unit attack able plan. This approach over phone relate.",
+        "bio": "Age movement significant that difficult per. Enter partner according sit past send."
+    },
+    "currency": [
+        "PAB",
+        "Panamanian balboa"
+    ]
+}
