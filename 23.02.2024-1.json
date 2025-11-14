@@ -1,0 +1,25 @@
+{
+    "name": "Kelsey Reed",
+    "age": 93,
+    "address": {
+        "street": "Heather Haven",
+        "city": "Lake Donna",
+        "state": "Idaho",
+        "zip": "06556"
+    },
+    "contact": {
+        "phone": "243-214-6105x41842",
+        "servicePhone": "800436743"
+    },
+    "birthday": "1932-06-04",
+    "ip": "146.128.159.111",
+    "foo": "bar",
+    "profile": {
+        "about": "Election environmental religious between billion knowledge. Mention leave business town free fly word matter. Fight trade current believe camera think morning. Child range job hard list lose ball.",
+        "bio": "Interesting large shoulder decide catch attack but. Sport individual everything maintain mission soon."
+    },
+    "currency": [
+        "MNT",
+        "Mongolian tugrik"
+    ]
+}
