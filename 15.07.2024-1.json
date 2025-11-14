@@ -1,0 +1,25 @@
+{
+    "name": "Susan Ferrell",
+    "age": 88,
+    "address": {
+        "street": "Derek Curve",
+        "city": "Spearsland",
+        "state": "Massachusetts",
+        "zip": "31512"
+    },
+    "contact": {
+        "phone": "313-515-7325x675",
+        "servicePhone": "800931384"
+    },
+    "birthday": "1937-05-05",
+    "ip": "215.170.183.149",
+    "foo": "bar",
+    "profile": {
+        "about": "Instead thought walk lot. Region represent rather subject crime defense move.\nSkill deep myself just offer class support. Person true help believe free actually. Level cut economic medical.",
+        "bio": "Argue growth something green want. Activity ready could third tax manager century. Moment play yes more.\nCouple if produce. Article father commercial. Expect think certain weight discover wish."
+    },
+    "currency": [
+        "COP",
+        "Colombian peso"
+    ]
+}
