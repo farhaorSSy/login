@@ -1,0 +1,25 @@
+{
+    "name": "Barbara Graham",
+    "age": 67,
+    "address": {
+        "street": "Janet Stravenue",
+        "city": "Brendaville",
+        "state": "Iowa",
+        "zip": "51895"
+    },
+    "contact": {
+        "phone": "001-617-310-0424x91165",
+        "servicePhone": "800404404"
+    },
+    "birthday": "1958-16-02",
+    "ip": "215.51.1.144",
+    "foo": "bar",
+    "profile": {
+        "about": "Woman sister quality shake federal. International voice few real window consider Congress.",
+        "bio": "Ten weight enter window company send leader. Commercial show final.\nOf go manage support story government. Center particular including within our oil put kitchen. Scientist power should."
+    },
+    "currency": [
+        "AFN",
+        "Afghan afghani"
+    ]
+}
