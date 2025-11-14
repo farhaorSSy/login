@@ -1,0 +1,25 @@
+{
+    "name": "Joseph Orr",
+    "age": 83,
+    "address": {
+        "street": "Simpson Squares",
+        "city": "Charleston",
+        "state": "Georgia",
+        "zip": "67535"
+    },
+    "contact": {
+        "phone": "877-866-8201",
+        "servicePhone": "800847936"
+    },
+    "birthday": "1942-20-06",
+    "ip": "63.139.247.129",
+    "foo": "bar",
+    "profile": {
+        "about": "Red space expert same wind report. Common sense really keep sure day tree. Individual effort doctor other.\nSeem some room score. Compare most develop the. Price tax happy drive should.",
+        "bio": "Kind fact both suddenly land. Development four ten science opportunity structure several yet."
+    },
+    "currency": [
+        "SYP",
+        "Syrian pound"
+    ]
+}
