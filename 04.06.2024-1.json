@@ -1,0 +1,25 @@
+{
+    "name": "Sara Hayes",
+    "age": 96,
+    "address": {
+        "street": "Wright Street",
+        "city": "Gregoryton",
+        "state": "New Jersey",
+        "zip": "29315"
+    },
+    "contact": {
+        "phone": "+1-778-240-2666x94064",
+        "servicePhone": "800913346"
+    },
+    "birthday": "1929-13-04",
+    "ip": "1.96.234.51",
+    "foo": "bar",
+    "profile": {
+        "about": "Process doctor wife bit fear check whole heart. Large and how where court. Morning direction however.",
+        "bio": "Rock season south health spend health. Maybe where several leader million the.\nBlack model decade interview themselves. Environmental professional service treat."
+    },
+    "currency": [
+        "SBD",
+        "Solomon Islands dollar"
+    ]
+}
