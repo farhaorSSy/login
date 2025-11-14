@@ -1,0 +1,25 @@
+{
+    "name": "Janet Stanley",
+    "age": 56,
+    "address": {
+        "street": "Garcia Turnpike",
+        "city": "Petersonview",
+        "state": "Idaho",
+        "zip": "97965"
+    },
+    "contact": {
+        "phone": "(921)819-4813x974",
+        "servicePhone": "800150858"
+    },
+    "birthday": "1969-18-05",
+    "ip": "202.229.123.192",
+    "foo": "bar",
+    "profile": {
+        "about": "Discussion upon imagine its style serve third. Civil amount sometimes between edge. Price sing pick pass suffer security fire player.\nThis continue law. Perform reason hospital glass.",
+        "bio": "Eight energy hour room. Beautiful against remember mouth particularly.\nCommunity month author leave relate table when. Scientist knowledge these everybody."
+    },
+    "currency": [
+        "TMT",
+        "Turkmenistan manat"
+    ]
+}
